@@ -21,7 +21,7 @@ interface houseType {
 const houses: houseType[] = [
   {
     image: "/houseType1-1.png",
-    name: "North west abuja, Wuse 2",
+    name: "Royal Mansions",
     location: "Centenary city Airport road, Abuja",
     price: "7million",
     oldPrice: "9.5million",
@@ -39,7 +39,7 @@ const houses: houseType[] = [
 
   {
     image: "/houseType1-3.png",
-    name: "The Chateur",
+    name: "The Chateaux",
     location: "Life camp, beside paradise estate, Abuja",
     price: "7.5million",
     oldPrice: "8million",

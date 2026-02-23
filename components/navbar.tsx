@@ -93,8 +93,8 @@ export default function Navbar() {
         })}
       </div>
       <div className="w-1/3 hidden lg:block relative">
-        <div className="w-full">
-          <button className="w-full bg-[] text-right p-4 cursor-pointer">
+        <div className="w-full flex justify-end">
+          <button className="bg-[#BF6028] text-[#f3f3f3] px-3 py-2 rounded-[8px] cursor-pointer">
             Own a Property
           </button>
         </div>
@@ -138,20 +138,8 @@ export default function Navbar() {
           })}
         </div>
 
-        <div className="w-full relative">
-          <button
-            className={`
-      absolute top-1/2 right-2 transform -translate-y-1/2 
-      p-1.5 rounded-lg transition-all duration-300
-      
-          ? "bg-gradient-to-br from-[#3B9B48] to-emerald-500 text-[#212121] scale-110"
-          : "bg-gray-100 text-[#999999] hover:bg-gray-200"
-    
-    `}
-            aria-label="Search"
-          >
-            Own a Property
-          </button>
+        <div>
+          <button className="bg-[#000">Own a Property</button>
         </div>
       </div>
     </nav>

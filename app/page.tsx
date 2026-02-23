@@ -1,3 +1,5 @@
+import About from "@/components/about";
+import Footer from "@/components/footer";
 import Hero from "@/components/hero";
 import HouseType from "@/components/houseType";
 import Navbar from "@/components/navbar";
@@ -10,8 +12,9 @@ export default function Home() {
       <main className="">
         <Navbar />
         <Hero />
+        <About />
         <HouseType />
-        <div className="w-full min-h-50">hello</div>
+        <Footer />
       </main>
     </div>
   );
