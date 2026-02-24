@@ -10,9 +10,9 @@ import {
 export default function Footer() {
   return (
     <>
-      <footer>
-        <section className="bg-gray-100 flex flex-row gap-29 text-gray-600 p-6 md:px-12 mt-20 h-100">
-          <div className="w-1/3">
+      <footer className="bg-gray-100 py-10 px-6 md:px-12 mt-20">
+        <section className="flex flex-col md:flex-row gap-8 justify-between text-gray-600">
+          <div className="w-full md:w-1/3">
             {/* <img src="/images/logo4.svg" className="mb-10"> */}
             <div className="text-[36px] font-bold italic">MBejet</div>
 
@@ -68,11 +68,11 @@ export default function Footer() {
             </div>
           </div>
         </section>
-        <hr className="opacity-15" />
-        <section className="bg-gray-100 text-gray-600 p-10">
-          <div className="flex flex-row gap-100">
+        <hr className="opacity-15 my-6" />
+        <section className="text-gray-600">
+          <div className="flex flex-col md:flex-row gap-6 justify-between">
             <p>Copyright © 2026 Mbejet. All Rights Reserved</p>
-            <div className="flex flex-row gap-5">
+            <div className="flex flex-col md:flex-row gap-3 md:gap-5">
               <a href="#">Privacy </a>
               <a href="#">Policy</a>
               <a href="#">About Us</a>

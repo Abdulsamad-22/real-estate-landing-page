@@ -25,7 +25,7 @@ const houses: houseType[] = [
     location: "Centenary city Airport road, Abuja",
     price: "7million",
     oldPrice: "9.5million",
-    buttonText: "Take a Tour",
+    buttonText: "More details",
   },
 
   {
@@ -34,7 +34,7 @@ const houses: houseType[] = [
     location: "Wuye, Abuja",
     price: "10million",
     oldPrice: "12.5million",
-    buttonText: "Take a Tour",
+    buttonText: "More details",
   },
 
   {
@@ -43,7 +43,7 @@ const houses: houseType[] = [
     location: "Life camp, beside paradise estate, Abuja",
     price: "7.5million",
     oldPrice: "8million",
-    buttonText: "Take a Tour",
+    buttonText: "More details",
   },
 
   {
@@ -52,7 +52,7 @@ const houses: houseType[] = [
     location: "Cosgroove smart estate Guzape, Abuja",
     price: "12million",
     oldPrice: "14million",
-    buttonText: "Take a Tour",
+    buttonText: "More details",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function HouseType() {
             key={house.name}
             className="house-card w-full border-[1px] border-[#EEE9E6] rounded-[8px]"
           >
-            <div className="relative w-full h-[351px] rounded-[8px]">
+            <div className="relative h-64 md:h-70 lg:h-80 rounded-[8px]">
               <Image
                 src={house.image}
                 fill
@@ -127,7 +127,7 @@ export default function HouseType() {
                 </div>
               </div>
 
-              <button className="w-full bg-[#BF6028] text-[#f3f3f3] px-4 py-3 rounded-[8px] mt-3">
+              <button className="inline-block bg-[#BF6028] text-[#f3f3f3] px-4 py-3 rounded-[8px] mt-3">
                 {house.buttonText}
               </button>
             </div>
