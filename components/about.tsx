@@ -1,8 +1,13 @@
 "use client";
 
-import { Globe, GraduationCap, Handshake } from "phosphor-react";
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap/all";
+import { Globe, Handshake, Key, TrendUp } from "phosphor-react";
 
 export default function About() {
+  useGSAP(() => {
+    const aboutTimeline = gsap.timeline();
+  }, []);
   return (
     <section className="bg-[#fff] flex flex-col gap-4 md:flex-row lg:flex-row px-6 md:px-12 my-15">
       <div className="flex flex-col md:flex-row items-start lg:items-center gap-10">
@@ -15,7 +20,7 @@ export default function About() {
             Our Impact
           </h2>
 
-          <p className="text-sm text-[#666] text-center md:text-left leading-7 mt-4 lg:w-[82%]">
+          <p className="text-sm md:text-[1rem] text-[#666] text-center md:text-left leading-7 mt-4 lg:w-[82%]">
             We've made it possible for more than 330 companies to support local
             causes around the world. We help companies expand their
             philanthropic footprint with global nonprofit vetting, grantmaking,
@@ -32,7 +37,7 @@ export default function About() {
             <div className="bg-gradient-to-b from-[#E4EDFD] to-[#fff] p-5 rounded-full">
               <Globe
                 className="text-[#BF6028] transition-transform duration-300 hover:scale-90"
-                size={60}
+                size={50}
               />
             </div>
             <div className="text-center md:text-left">
@@ -46,9 +51,9 @@ export default function About() {
 
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
             <div className="bg-gradient-to-b from-[#E4EDFD] to-[#fff] p-5 rounded-full">
-              <Globe
+              <TrendUp
                 className="text-[#BF6028] transition-transform duration-300 hover:scale-90"
-                size={60}
+                size={50}
               />
             </div>
             <div className="text-center md:text-left">
@@ -62,9 +67,9 @@ export default function About() {
 
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
             <div className="bg-gradient-to-b from-[#E4EDFD] to-[#fff]-100 px-5 py-6 rounded-full">
-              <GraduationCap
+              <Key
                 className="text-[#BF6028] transition-transform duration-300 hover:scale-90"
-                size={60}
+                size={50}
               />
             </div>
             <div className="text-center md:text-left">
