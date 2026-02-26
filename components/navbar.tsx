@@ -64,9 +64,9 @@ export default function Navbar() {
     >
       <div className="w-1/3 text-[36px] font-bold italic">MBejet</div>
       <div className="w-2/3 hidden lg:flex items-center justify-center space-x-8 p-2">
-        {["Home", "About", "Projects", "Payment Plan"].map((item) => {
+        {["Home", "About", "Projects"].map((item) => {
           const href =
-            item.toLowerCase() === "home" ? "/" : `/${item.toLowerCase()}`;
+            item.toLowerCase() === "home" ? "/" : `#${item.toLowerCase()}`;
 
           const isActive =
             href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -75,7 +75,9 @@ export default function Navbar() {
             <Link key={item} href={href} className="group relative">
               <span
                 className={`
-                font-medium text-[1.125rem] transition-colors duration-300 ${isActive && "text-[BF6028]"}
+                font-medium text-[1.125rem] transition-colors duration-300 ${
+                  isActive ? "text-[#C16F3C]" : "group-hover:text-[#C16F3C]"
+                }
                 
               `}
               >
@@ -94,7 +96,7 @@ export default function Navbar() {
       </div>
       <div className="w-1/3 hidden lg:block relative">
         <div className="w-full flex justify-end">
-          <button className="bg-[#BF6028] text-[#f3f3f3] px-3 py-2 rounded-[8px] cursor-pointer">
+          <button className="bg-[#BF6028] text-[#f3f3f3] px-4 py-3 rounded-[8px] cursor-pointer">
             Own a Property
           </button>
         </div>
@@ -104,7 +106,7 @@ export default function Navbar() {
           e.stopPropagation();
           toggleMenu();
         }}
-        className="block lg:hidden text-[#f3f3f3]"
+        className="block lg:hidden"
         size={32}
       />
 
@@ -117,9 +119,9 @@ export default function Navbar() {
 `}
       >
         <div className="flex flex-col lg:flex-row gap-4 p-2 mb-4">
-          {["Home", "About", "Projects", "Payment Plan"].map((item) => {
+          {["Home", "About", "Projects"].map((item) => {
             const href =
-              item.toLowerCase() === "home" ? "/" : `/${item.toLowerCase()}`;
+              item.toLowerCase() === "home" ? "/" : `#${item.toLowerCase()}`;
             return (
               <Link
                 key={item}
@@ -139,7 +141,11 @@ export default function Navbar() {
         </div>
 
         <div>
-          <button className="bg-[#000">Own a Property</button>
+          <div className="w-full">
+            <button className="bg-[#BF6028] text-[#f3f3f3] px-4 py-3 rounded-[8px] cursor-pointer">
+              Own a Property
+            </button>
+          </div>
         </div>
       </div>
     </nav>
