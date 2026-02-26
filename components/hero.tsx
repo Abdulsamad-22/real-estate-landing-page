@@ -36,16 +36,16 @@ export default function Hero() {
         className=" absolute bottom-40 md:left-20 z-10 text-white text-center md:text-left"
       >
         <div className="mb-8">
-          <p className="text-[1rem] text-[1rem] mb-2">/ WELCOME TO MBEJET</p>
+          <p className="text-[1rem] font-regular mb-2">
+            WELCOME TO ELORA HOMES
+          </p>
           <h1
             id="header-text"
             className="text-[42px] flex flex-col font-bold mb-2"
           >
             Your Home. <span className="">Your Comfort. Your Dream.</span>
           </h1>
-          <p className="text-[1rem]">
-            Where your dream comfort is made a reality
-          </p>
+          <p className="text-[1rem]">Comfort starts with the right address.</p>
         </div>
 
         <div className="w-full flex items-center justify-center md:justify-start gap-2 ">

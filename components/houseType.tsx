@@ -131,7 +131,7 @@ export default function HouseType() {
             key={house.name}
             className="house-card w-full border-[1px] border-[#EEE9E6] rounded-[8px] property-card"
           >
-            <div className="relative h-64 md:h-70 lg:h-80 rounded-[8px]">
+            <div className="relative h-70 md:h-70 lg:h-80 rounded-[8px]">
               <Image
                 src={house.image}
                 fill
