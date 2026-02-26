@@ -13,7 +13,7 @@ export default function Footer() {
       <footer className="bg-gray-100 py-10 px-6 md:px-12 mt-20">
         <section className="flex flex-col md:flex-row gap-8 justify-between text-[#4B5563] py-4">
           <div className="w-full md:w-1/3">
-            <div className="text-[36px] font-bold italic">Elora Homes</div>
+            <div className="text-[2rem] font-bold italic">Elora</div>
 
             <p className="mb-6">
               Your trusted partner in buying, selling, and investing in
