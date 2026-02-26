@@ -60,28 +60,59 @@ export default function HouseType() {
   const sectionRef = useRef<HTMLDivElement | null>(null);
   const cardsRef = useRef<HTMLDivElement[]>([]);
 
-  useGSAP(() => {
-    gsap.set(cardsRef.current, {
-      y: 100,
-      opacity: 0,
-    });
+  useGSAP(
+    () => {
+      const mm = gsap.matchMedia();
 
-    gsap.to(cardsRef.current, {
-      y: 0,
-      opacity: 1,
-      duration: 0.8,
-      ease: "power2.out",
-      stagger: 0.15,
-      scrollTrigger: {
-        trigger: sectionRef.current,
-        start: "top 80%",
-        toggleActions: "play none none reverse",
-      },
-    });
-  }, []);
+      // Web view
+      mm.add("(min-width: 769px)", () => {
+        gsap.from(".property-card", {
+          y: 80,
+          opacity: 0,
+          duration: 1,
+          stagger: 0.2,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: "top 80%",
+            toggleActions: "play none none reverse",
+          },
+        });
+      });
+
+      // Mobile View
+      mm.add("(max-width: 768px)", () => {
+        const cards = gsap.utils.toArray<HTMLElement>(".property-card");
+
+        cards.forEach((card) => {
+          gsap.fromTo(
+            card,
+            {
+              y: 80,
+              opacity: 0,
+            },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.8,
+              ease: "power2.out",
+              scrollTrigger: {
+                trigger: card,
+                start: "top 85%",
+                toggleActions: "play none none reverse",
+              },
+            },
+          );
+        });
+      });
+
+      return () => mm.revert(); // clean up on unmount
+    },
+    { scope: sectionRef },
+  );
 
   return (
-    <section className="flex flex-col items-center mt-12">
+    <section id="projects" className="flex flex-col items-center mb-30">
       <div className="inline-block bg-[#EEE9E6] rounded-[4px] px-4 py-3 mb-8">
         <h2 className="text-[#1E0E05] text-[1rem] md:text-[1.125rem] font-semibold">
           Available Properties
@@ -98,7 +129,7 @@ export default function HouseType() {
               if (el) cardsRef.current[index] = el;
             }}
             key={house.name}
-            className="house-card w-full border-[1px] border-[#EEE9E6] rounded-[8px]"
+            className="house-card w-full border-[1px] border-[#EEE9E6] rounded-[8px] property-card"
           >
             <div className="relative h-64 md:h-70 lg:h-80 rounded-[8px]">
               <Image
