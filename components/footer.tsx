@@ -24,7 +24,7 @@ export default function Footer() {
             </p> */}
           </div>
 
-          <div className="w-2/3 flex flex-col md:flex-row items-start justify-end gap-20">
+          <div className="w-2/3 flex flex-col md:flex-row items-start justify-end gap-8 md:gap-20">
             <div>
               <h3 className="font-bold text-lg mb-2">About Us</h3>
               <ul>

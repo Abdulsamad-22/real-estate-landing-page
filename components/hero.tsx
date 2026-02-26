@@ -21,7 +21,7 @@ export default function Hero() {
     );
   }, []);
   return (
-    <section className="relative h-screen w-full z-0">
+    <section className="relative h-screen w-full mb-30 z-0">
       <Image
         src="/bg-image-container.png"
         alt="hero image"
