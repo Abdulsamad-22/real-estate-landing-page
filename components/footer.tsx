@@ -69,7 +69,7 @@ export default function Footer() {
         <hr className="opacity-15 my-6" />
         <section className="text-gray-600">
           <div className="flex flex-col md:flex-row gap-6 justify-between">
-            <p>Copyright © 2026 Mbejet. All Rights Reserved</p>
+            <p>Copyright © 2026 Elora. All Rights Reserved</p>
             <div className="flex flex-col md:flex-row gap-3 md:gap-5">
               <a href="#">Privacy </a>
               <a href="#">Policy</a>

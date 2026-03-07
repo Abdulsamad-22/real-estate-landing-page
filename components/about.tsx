@@ -105,13 +105,13 @@ export default function About() {
           </h2>
 
           <p className="text-sm md:text-[1rem] text-[#666] text-center md:text-left leading-7 mt-4 lg:w-[82%]">
-            At Mbejet, we make buying, selling, and investing in property simple
-            and transparent. We work closely with homeowners, first-time buyers,
-            and investors to find spaces that fit their goals and budget. With
-            local market insight, careful property selection, and hands-on
-            support from start to finish, we help our clients move forward with
-            confidence and secure real estate opportunities that truly add
-            long-term value.
+            At Elora Homes, we make buying, selling, and investing in property
+            simple and transparent. We work closely with homeowners, first-time
+            buyers, and investors to find spaces that fit their goals and
+            budget. With local market insight, careful property selection, and
+            hands-on support from start to finish, we help our clients move
+            forward with confidence and secure real estate opportunities that
+            truly add long-term value.
           </p>
           {/* <button className="mt-6 bg-[#BF6028] text-white py-4 px-8 rounded-full font-semibold text-sm hover:bg-[#AADB65] transition duration-300 cursor-pointer">
             DONATION NOW
